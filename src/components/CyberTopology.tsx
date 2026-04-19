@@ -23,6 +23,8 @@ interface CyberTopologyProps {
     lockdown: boolean;
     firewall: boolean;
     vesselAuth: boolean;
+    intrusionDetection: boolean;
+    sensitivity: number;
   };
 }
 
